@@ -1,0 +1,8 @@
+# MVMS (Multi-view and Multi-scale Infrared UAV Dataset)
+# YOLO detection format. Place images/ and labels/ beside this file under data/.
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: aircraft
