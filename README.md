@@ -6,6 +6,18 @@ It contains the trained weights, model definition, custom components, inference,
 validation, and an optional single-device training entry. Baselines, ablations,
 other detector families, datasets, and private training manifests are not included.
 
+## Visual Results
+
+<p align="center">
+  <img src="assets/qualitative_comparison.jpg" width="92%" alt="Qualitative comparison of the proposed method with YOLOv8, YOLO11, DETR and D-FINE on MVMS.">
+</p>
+<p align="center"><em>Qualitative detection comparison on the MVMS dataset.</em></p>
+
+<p align="center">
+  <img src="assets/small_target_scale_detail.jpg" width="92%" alt="Magnified views of extremely small UAV targets and their scale variation.">
+</p>
+<p align="center"><em>Extremely small UAV targets in air-to-air infrared scenes and magnified close-up views.</em></p>
+
 ## Components
 
 | Paper name | Code | Role |
@@ -124,3 +136,5 @@ detector, and the training/validation framework are provided by
 upstream notices and does not claim the base operators, P2 strategy, or framework
 as new work. The paper-specific components are described above. Add the final
 paper citation once publication details are available.
+
+> （注：部分内容由豆包 AI 生成）
